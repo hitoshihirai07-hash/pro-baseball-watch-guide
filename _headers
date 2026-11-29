@@ -1,7 +1,7 @@
 /data/articles.json
   Access-Control-Allow-Origin: *
   Access-Control-Allow-Methods: GET
-  Cache-Control: no-cache, must-revalidate
+  Cache-Control: no-store, no-cache, must-revalidate
 
 /feed.xml
   Content-Type: application/rss+xml; charset=utf-8
