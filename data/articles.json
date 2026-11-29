@@ -1,7 +1,7 @@
 {
   "site": "プロ野球観戦メモ",
   "baseUrl": "https://pro-baseball-watch-guide.com",
-  "updated": "2026-11-27",
+  "updated": "2026-11-29",
   "articles": [
     {
       "type": "watch-note",
@@ -3654,6 +3654,51 @@
       "nextPointLabels": [
         "打撃で注目する点",
         "走塁・守備で注目する点",
+        "次のシーズンに期待する点"
+      ],
+      "search": true,
+      "sitemap": true
+    },
+    {
+      "type": "watch-note",
+      "path": "/watch-notes/yuta-izuguchi-bestnine-gg-2026",
+      "source": "watch-notes/yuta-izuguchi-bestnine-gg-2026.html",
+      "contentSource": "content/watch-notes/yuta-izuguchi-bestnine-gg-2026.json",
+      "slug": "yuta-izuguchi-bestnine-gg-2026",
+      "title": "【選手フォーカス】泉口友汰｜2年連続ベストナイン＆ゴールデングラブ賞、攻守で巨人を支えた背番号35",
+      "listTitle": "【選手フォーカス】泉口友汰｜2年連続ベストナイン＆ゴールデングラブ賞、攻守で巨人を支えた背番号35",
+      "description": "2年連続でセ・リーグ遊撃手部門のベストナインと三井ゴールデン・グラブ賞をダブル受賞した巨人・泉口友汰。4月のアクシデントを乗り越えて129試合に出場し、打率.264・8本塁打・49打点・守備率.979を記録した2026年シーズンをPlayer Lensのデータと観戦メモで振り返ります。",
+      "listDescription": "2年連続でベストナイン＆三井ゴールデン・グラブ賞をダブル受賞。4月のアクシデントを乗り越え、攻守で巨人を支え抜いた泉口友汰の2026年シーズンを振り返ります。",
+      "category": "観戦メモ",
+      "group": "watch-notes",
+      "published": "2026-11-29",
+      "updated": "2026-11-29",
+      "keywords": [
+        "泉口友汰",
+        "ベストナイン",
+        "ゴールデングラブ賞",
+        "巨人",
+        "遊撃手",
+        "2026年",
+        "選手フォーカス"
+      ],
+      "tags": [
+        "giants",
+        "player-usage"
+      ],
+      "badges": [
+        "巨人戦",
+        "選手・起用"
+      ],
+      "articleType": "選手について感じたこと",
+      "nextPoints": [
+        "対左投手への対応力アップと初の2桁本塁打",
+        "浦田俊輔らと築く新シーズンの二遊間コンビネーション",
+        "松井新監督のもとでの打順起用と年間フル稼働"
+      ],
+      "nextPointLabels": [
+        "打撃で注目する点",
+        "守備・連係で注目する点",
         "次のシーズンに期待する点"
       ],
       "search": true,
