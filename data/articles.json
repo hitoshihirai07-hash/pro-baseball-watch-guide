@@ -1,8 +1,45 @@
 {
   "site": "プロ野球観戦メモ",
   "baseUrl": "https://pro-baseball-watch-guide.com",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "articles": [
+    {
+      "type": "article",
+      "path": "/articles/fa-compensation-protect-2026",
+      "source": "articles/fa-compensation-protect-2026.html",
+      "slug": "fa-compensation-protect-2026",
+      "title": "【2026年オフ】プロ野球FAの人的補償ルール変更と28人プロテクトの見方｜35歳以上免除・2027年撤廃を解説",
+      "listTitle": "【2026年オフ】プロ野球FAの人的補償ルール変更と28人プロテクトの見方｜35歳以上免除・2027年撤廃を解説",
+      "description": "2026年オフのプロ野球FAは「35歳以上の補償免除」が先行スタートし、2027年オフからは人的補償が撤廃されます。28人プロテクト制度ラストイヤーとなる今オフのルールと注目ケースを整理し、Player Lensの28人プロテクトシミュレーターの使い方も紹介します。",
+      "listDescription": "35歳以上の補償免除と2027年オフからの人的補償撤廃、28人プロテクトラストイヤーの見方を整理。Player Lensシミュレーターへの入口も案内します。",
+      "category": "制度解説",
+      "group": "game-view",
+      "published": "2026-11-30",
+      "updated": "2026-11-30",
+      "keywords": [
+        "プロ野球 FA 2026",
+        "FA ルール変更",
+        "人的補償 撤廃",
+        "28人プロテクト",
+        "プロテクト 仕組み",
+        "35歳以上 補償免除",
+        "ドラフト指名権 譲渡",
+        "FA ランク",
+        "Aランク Bランク Cランク",
+        "Player Lens"
+      ],
+      "tags": [
+        "fa-protect"
+      ],
+      "badges": [
+        "2026年",
+        "FA・人的補償",
+        "制度解説"
+      ],
+      "search": true,
+      "sitemap": true,
+      "order": 0
+    },
     {
       "type": "watch-note",
       "path": "/watch-notes/2026-rookie-of-the-year-prediction",
