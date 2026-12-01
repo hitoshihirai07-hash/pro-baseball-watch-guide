@@ -130,31 +130,67 @@ function latestGiantsWatchNotes(data, limit = 3) {
 }
 
 function generateGiants(data) {
-  const html = latestGiantsWatchNotes(data)
-    .map(item => articleCard(item, item.path))
-    .join('\n');
+  const notes = latestGiantsWatchNotes(data, 4);
+  const leadNote = notes[0];
+  const subNotes = notes.slice(1, 4);
   const file = 'giants/index.html';
-  let source = replaceBlock(read(file), 'GIANTS_WATCH_NOTES', html);
+  let source = read(file);
+
+  const latestUpdated = leadNote ? (leadNote.updated || leadNote.published) : data.updated;
+  const badgeHtml = `<span class="giants-updated-badge">最新メモ更新：${formatDate(latestUpdated)}</span>`;
+  source = replaceBlock(source, 'GIANTS_UPDATED_BADGE', badgeHtml);
+
   const latestWithNextPoints = latestGiantsWatchNotes(data, 20)
     .find(item => Array.isArray(item.nextPoints) && item.nextPoints.length === 3);
-  const nextPointsHtml = latestWithNextPoints
-    ? `<section aria-labelledby="next-card-points-title" class="container section">
-<div class="section-title">
-<p class="eyebrow">From The Latest Note</p>
-<h2 id="next-card-points-title">次カードで見たい3つ</h2>
-<p class="section-description"><a href="${escapeHtml(latestWithNextPoints.path)}">${escapeHtml(latestWithNextPoints.listTitle || latestWithNextPoints.title)}</a>から、次の試合で見たい点をまとめています。</p>
+
+  const leadDateText = leadNote
+    ? `${formatDate(leadNote.published)}公開${leadNote.updated && leadNote.updated !== leadNote.published ? ` / ${formatDate(leadNote.updated)}更新` : ''}`
+    : '';
+  const leadHtml = leadNote
+    ? `<article class="giants-featured-note" data-watch-note-item="" data-watch-note-tags="${escapeHtml((leadNote.tags || []).join(' '))}">
+<div aria-label="記事の分類" class="badge-list"><span class="badge">最新ピックアップ</span>${(leadNote.badges || []).map(value => `<span class="badge">${escapeHtml(value)}</span>`).join('')}</div>
+<h3><a href="${escapeHtml(leadNote.path)}">${escapeHtml(leadNote.listTitle || leadNote.title)}</a></h3>
+<p>${escapeHtml(leadNote.listDescription || leadNote.description)}</p>
+<div class="giants-featured-meta">
+<p class="microcopy">${leadDateText}</p>
+<a class="text-link" href="${escapeHtml(leadNote.path)}">記事を読む →</a>
 </div>
-<div class="featured-article-grid">
+</article>`
+    : '';
+
+  const pointsHtml = latestWithNextPoints
+    ? `<aside aria-labelledby="next-card-points-title" class="giants-points-panel">
+<div class="giants-points-panel-head">
+<p class="eyebrow">Key Points</p>
+<h3 id="next-card-points-title">いま注目したい3つのポイント</h3>
+</div>
+<ol class="giants-points-list">
 ${latestWithNextPoints.nextPoints.map((point, index) => {
   const labels = Array.isArray(latestWithNextPoints.nextPointLabels) && latestWithNextPoints.nextPointLabels.length === 3
     ? latestWithNextPoints.nextPointLabels
     : DEFAULT_NEXT_POINT_LABELS;
-  return `<article class="featured-article-card"><span class="badge">${index + 1}</span><h3>${escapeHtml(labels[index])}</h3><p>${escapeHtml(point)}</p></article>`;
+  return `<li><span class="giants-point-num">${index + 1}</span><div><strong>${escapeHtml(labels[index])}</strong><span>${escapeHtml(point)}</span></div></li>`;
 }).join('\n')}
-</div>
-</section>`
+</ol>
+</aside>`
     : '';
-  source = replaceBlock(source, 'GIANTS_NEXT_POINTS', nextPointsHtml);
+
+  source = replaceBlock(source, 'GIANTS_FEATURED_AND_POINTS', `<div class="giants-latest-layout">\n${leadHtml}\n${pointsHtml}\n</div>`);
+
+  const subNotesHtml = subNotes.map(item => {
+    const dateText = `${formatDate(item.published)}公開${item.updated && item.updated !== item.published ? ` / ${formatDate(item.updated)}更新` : ''}`;
+    return `<article class="giants-subnote-card" data-watch-note-item="" data-watch-note-tags="${escapeHtml((item.tags || []).join(' '))}">
+${badges(item)}
+<h3><a href="${escapeHtml(item.path)}">${escapeHtml(item.listTitle || item.title)}</a></h3>
+<p>${escapeHtml(item.listDescription || item.description)}</p>
+<div class="giants-subnote-foot">
+<p class="microcopy">${dateText}</p>
+<a class="text-link" href="${escapeHtml(item.path)}">読む →</a>
+</div>
+</article>`;
+  }).join('\n');
+
+  source = replaceBlock(source, 'GIANTS_WATCH_NOTES', subNotesHtml);
   write(file, source);
 }
 
