@@ -1,7 +1,7 @@
 {
   "site": "プロ野球観戦メモ",
   "baseUrl": "https://pro-baseball-watch-guide.com",
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "articles": [
     {
       "type": "article",
@@ -1173,7 +1173,7 @@
       "category": "応援席",
       "group": "watch-guide",
       "published": "2026-06-17",
-      "updated": "2026-11-10",
+      "updated": "2026-12-05",
       "keywords": [
         "応援席",
         "ビジター席",
@@ -3361,7 +3361,7 @@
       "category": "観戦メモ",
       "group": "watch-notes",
       "published": "2026-11-08",
-      "updated": "2026-11-08",
+      "updated": "2026-12-05",
       "keywords": [
         "2027年 巨人 日程",
         "巨人 開幕戦 2027",
