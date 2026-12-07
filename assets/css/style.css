@@ -237,3 +237,12 @@
 @media (max-width:520px){
   .giants-snapshot-grid{grid-template-columns:1fr}
 }
+
+#article-index .article-card { display: block; min-width: 0; overflow-wrap: anywhere; }
+#article-index .watch-note-filter { margin: 20px 0; }
+#article-index button[aria-pressed="true"], #index-pages button[aria-current="page"] {
+  background: var(--ink); border-color: var(--ink); color: white;
+}
+#index-pages button:disabled { cursor: default; opacity: .65; }
+#article-index [hidden] { display: none; }
+#article-guide .text-link { white-space: normal; }

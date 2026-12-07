@@ -1,3 +1,4 @@
+import { updateArticleIndex } from './article-index.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -5,23 +6,8 @@ import { fileURLToPath } from 'node:url';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const RECOMMENDATIONS_PATH = path.join(ROOT, 'data', 'recommendations.json');
 const ARTICLES_DATA_PATH = path.join(ROOT, 'data', 'articles.json');
-const ARTICLES_INDEX_PATH = path.join(ROOT, 'articles', 'index.html');
 const SITEMAP_PATH = path.join(ROOT, 'sitemap.xml');
 const SITE_URL = 'https://pro-baseball-watch-guide.com';
-
-function escapeHtml(value = '') {
-  return String(value)
-    .replaceAll('&', '&amp;')
-    .replaceAll('<', '&lt;')
-    .replaceAll('>', '&gt;')
-    .replaceAll('"', '&quot;')
-    .replaceAll("'", '&#39;');
-}
-
-function formatDate(date) {
-  const [year, month, day] = String(date).split('-').map(Number);
-  return `${year}年${month}月${day}日`;
-}
 
 function validateRecommendationData(data) {
   if (!data || !Array.isArray(data.articles)) {
@@ -81,80 +67,7 @@ function mergeIntoArticleData(recommendations) {
     data.updated || ''
   );
   fs.writeFileSync(ARTICLES_DATA_PATH, JSON.stringify(data, null, 2) + '\n', 'utf8');
-  return previousRecommendationPaths;
-}
-
-function badges(item) {
-  const values = item.badges?.length ? item.badges : [item.category].filter(Boolean);
-  return `<div aria-label="記事の分類" class="badge-list">${values.map(value => `<span class="badge">${escapeHtml(value)}</span>`).join('')}</div>`;
-}
-
-function articleCard(item) {
-  const href = item.path.replace('/articles/', '');
-  return `<article class="article-card compact">
-<div>
-${badges(item)}
-<h3><a href="${escapeHtml(href)}">${escapeHtml(item.listTitle || item.title)}</a></h3>
-<p>${escapeHtml(item.listDescription || item.description)}</p>
-<p class="microcopy">${formatDate(item.published)}公開${item.updated && item.updated !== item.published ? ` / ${formatDate(item.updated)}更新` : ''}</p>
-</div>
-<a class="text-link" href="${escapeHtml(href)}">読む →</a>
-</article>`;
-}
-
-function recommendationSection(items) {
-  const sorted = [...items].sort((a, b) => {
-    const orderDiff = (a.order ?? 999) - (b.order ?? 999);
-    return orderDiff || b.published.localeCompare(a.published);
-  });
-  return `<!-- AUTO:RECOMMENDATIONS:START -->
-<section class="container section article-category-block" id="watch-gear">
-<div class="category-heading"><div><p class="eyebrow">Watching Gear</p><h2>観戦グッズ・おすすめ</h2></div><p>球場観戦を快適にするアイテムや、観戦記録・普段使いでも楽しめる野球ファングッズを紹介します。</p></div>
-<div class="category-article-grid">
-${sorted.map(articleCard).join('\n')}
-</div>
-</section>
-<!-- AUTO:RECOMMENDATIONS:END -->`;
-}
-
-function updateArticlesIndex(items) {
-  let html = fs.readFileSync(ARTICLES_INDEX_PATH, 'utf8');
-
-  html = html.replace(/\n?<!-- AUTO:RECOMMENDATIONS:START -->[\s\S]*?<!-- AUTO:RECOMMENDATIONS:END -->\n?/g, '\n');
-
-  const guideStart = '<section class="container section article-category-block" id="watch-guide">';
-  if (!html.includes(guideStart)) {
-    throw new Error('articles/index.html の観戦準備・特集セクションを確認できません。');
-  }
-  if (items.length) {
-    html = html.replace(guideStart, `${recommendationSection(items)}\n${guideStart}`);
-  }
-
-  const gearChip = '<a class="category-chip" href="#watch-gear">観戦グッズ・おすすめ</a>';
-  html = html.replace(gearChip, '');
-  const guideChip = '<a class="category-chip" href="#watch-guide">観戦準備・特集</a>';
-  if (!html.includes(guideChip)) {
-    throw new Error('articles/index.html のカテゴリショートカットを確認できません。');
-  }
-  if (items.length) html = html.replace(guideChip, `${gearChip}${guideChip}`);
-
-  const gearSuggestion = '<button data-search-suggestion="観戦グッズ" type="button">観戦グッズ</button>';
-  html = html.replace(gearSuggestion, '');
-  const streamingSuggestion = '<button data-search-suggestion="配信" type="button">配信</button>';
-  if (items.length && html.includes(streamingSuggestion)) {
-    html = html.replace(streamingSuggestion, `${streamingSuggestion}${gearSuggestion}`);
-  }
-
-  html = html.replaceAll(
-    '観戦メモ、試合の見方、12球団・球場、中継・配信、データ、観戦準備・特集',
-    '観戦メモ、試合の見方、12球団・球場、中継・配信、データ、観戦グッズ・おすすめ、観戦準備・特集'
-  );
-  html = html.replace(
-    '観戦メモ、Player Lens・データ、試合の見方、12球団・球場、中継・配信から、気になるテーマを選べます。',
-    '観戦メモ、Player Lens・データ、試合の見方、12球団・球場、中継・配信、観戦グッズ・おすすめから、気になるテーマを選べます。'
-  );
-
-  fs.writeFileSync(ARTICLES_INDEX_PATH, html, 'utf8');
+  return { articles: data.articles, previousRecommendationPaths };
 }
 
 function escapeRegExp(value) {
@@ -191,8 +104,8 @@ if (!fs.existsSync(RECOMMENDATIONS_PATH)) {
 
 const source = JSON.parse(fs.readFileSync(RECOMMENDATIONS_PATH, 'utf8'));
 validateRecommendationData(source);
-const recommendations = source.articles.map(normalizeItem);
-const previousRecommendationPaths = mergeIntoArticleData(recommendations);
-updateArticlesIndex(recommendations);
+const recommendations = source.articles.filter(item => !item.draft && (!item.status || item.status === 'published')).map(normalizeItem);
+const { articles, previousRecommendationPaths } = mergeIntoArticleData(recommendations);
+updateArticleIndex(articles);
 updateSitemap(recommendations, previousRecommendationPaths);
 console.log(`おすすめ記事 ${recommendations.length}件を記事検索・記事一覧・サイトマップへ反映しました。`);

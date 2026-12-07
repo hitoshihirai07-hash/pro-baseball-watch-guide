@@ -1,3 +1,4 @@
+import { updateArticleIndex } from './article-index.mjs';
 import fs from 'node:fs';
 import {syncSiteHeaders} from './sync-site-header.mjs';
 import path from 'node:path';
@@ -53,11 +54,6 @@ function formatDate(date) {
   return `${year}年${month}月${day}日`;
 }
 
-function hrefForArticlesIndex(item) {
-  if (item.path.startsWith('/articles/')) return item.path.replace('/articles/', '');
-  return `..${item.path}`;
-}
-
 function badges(item) {
   const values = item.badges?.length ? item.badges : [item.category].filter(Boolean);
   return `<div aria-label="記事の分類" class="badge-list">${values.map(value => `<span class="badge">${escapeHtml(value)}</span>`).join('')}</div>`;
@@ -80,21 +76,11 @@ ${options.showDate === false ? '' : `<p class="microcopy">${formatDate(item.publ
 </article>`;
 }
 
-function categorySection({ id, eyebrow, title, description, items, extra = '' }) {
-  return `<section class="container section article-category-block" id="${id}">
-<div class="category-heading"><div><p class="eyebrow">${eyebrow}</p><h2>${title}</h2></div><p>${description}</p></div>
-<div class="category-article-grid">
-${items.map(item => articleCard(item, hrefForArticlesIndex(item), { compact: true })).join('\n')}
-</div>
-${extra}
-</section>`;
-}
-
 function validate(data) {
   if (!Array.isArray(data.articles)) throw new Error('data/articles.json の articles が配列ではありません。');
   const paths = new Set();
   for (const item of data.articles) {
-    for (const key of ['path', 'source', 'title', 'published', 'group']) {
+    for (const key of ['path', 'source', 'title', 'group', ...(item.type === 'watch-note' ? ['published'] : [])]) {
       if (!item[key]) throw new Error(`${item.path || '不明'}: ${key} がありません。`);
     }
     if (paths.has(item.path)) throw new Error(`重複URL: ${item.path}`);
@@ -208,82 +194,6 @@ function generateWatchNotes(data) {
   write(file, source);
 }
 
-function generateArticlesIndex(data) {
-  const byGroup = group => data.articles
-    .filter(item => item.group === group)
-    .sort((a, b) => {
-      const orderDiff = (a.order ?? 999) - (b.order ?? 999);
-      return orderDiff || b.published.localeCompare(a.published);
-    });
-
-  const latestNotes = byGroup('watch-notes').slice(0, 3);
-  const watchSection = `<section class="container section article-category-block" id="watch-notes">
-<div class="category-heading"><div><p class="eyebrow">Watch Notes</p><h2>観戦メモ</h2></div><p>巨人戦を中心に、試合で気になった選手・起用・チームの変化を新しい順に残しています。</p></div>
-<article class="article-card category-feature"><div><span class="badge">観戦メモ一覧</span><h3><a href="../watch-notes/">観戦メモをまとめて読む</a></h3><p>カードの振り返り、選手や起用について感じたことを一覧から探せます。</p></div><a class="text-link" href="../watch-notes/">一覧を見る →</a></article>
-<div class="category-article-grid">
-${latestNotes.map(item => articleCard(item, `..${item.path}`, { compact: true })).join('\n')}
-</div>
-</section>`;
-
-  const sections = [
-    watchSection,
-    categorySection({
-      id: 'data',
-      eyebrow: 'Player Lens & Data',
-      title: 'Player Lens・データ',
-      description: '試合で気になった選手を、シーズン成績・直近6試合・守備・バッテリーなどから見返します。',
-      items: byGroup('data')
-    }),
-    categorySection({
-      id: 'game-view',
-      eyebrow: 'Game View',
-      title: '試合の見方',
-      description: '先発、打順、継投、守備から、試合の流れを追うための記事です。',
-      items: byGroup('game-view')
-    }),
-    (() => {
-      const items = byGroup('teams-stadiums');
-      const overview = items.filter(item => !['12球団', '球場ガイド'].includes(item.category) || item.slug === 'teams');
-      const teams = items.filter(item => item.category === '12球団' && item.slug !== 'teams');
-      const stadiums = items.filter(item => item.category === '球場ガイド');
-      return `<section class="container section article-category-block" id="teams-stadiums">
-<div class="category-heading"><div><p class="eyebrow">Teams & Stadiums</p><h2>12球団・球場</h2></div><p>12球団の紹介、本拠地球場、球場ルールをそれぞれ一覧から選べます。</p></div>
-<div class="category-article-grid">
-${overview.map(item => articleCard(item, hrefForArticlesIndex(item), { compact: true })).join('\n')}
-</div>
-<div class="category-subsection"><h3>12球団ガイド</h3></div>
-<div class="category-article-grid">
-${teams.map(item => articleCard(item, hrefForArticlesIndex(item), { compact: true })).join('\n')}
-</div>
-<div class="category-subsection"><h3>球場ガイド</h3></div>
-<div class="category-article-grid">
-${stadiums.map(item => articleCard(item, hrefForArticlesIndex(item), { compact: true })).join('\n')}
-</div>
-</section>`;
-    })(),
-    categorySection({
-      id: 'watch-home',
-      eyebrow: 'Watch',
-      title: '中継・配信',
-      description: '見たい試合の主催球団を起点に、配信・テレビの確認方法を整理します。',
-      items: byGroup('watch-home')
-    })
-  ];
-
-  const watchGuide = byGroup('watch-guide');
-  const site = byGroup('site');
-  sections.push(`<section class="container section article-category-block" id="watch-guide">
-<div class="category-heading"><div><p class="eyebrow">Watching Guide</p><h2>観戦準備・特集</h2></div><p>チケット、応援席、シーズンの特集など、観戦前後に役立つ記事をまとめています。</p></div>
-<div class="category-article-grid">
-${watchGuide.map(item => articleCard(item, hrefForArticlesIndex(item), { compact: true })).join('\n')}
-</div>
-${site.map(item => articleCard(item, hrefForArticlesIndex(item), { compact: true, showDate: false })).join('\n')}
-</section>`);
-
-  const file = 'articles/index.html';
-  write(file, replaceBlock(read(file), 'ARTICLE_GROUPS', sections.join('\n')));
-}
-
 function generateSitemap(data) {
   const latestNote = data.articles
     .filter(item => item.type === 'watch-note')
@@ -311,7 +221,7 @@ function generateSitemap(data) {
   });
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${unique.map(entry => `  <url><loc>${SITE_URL}${entry.path}</loc><lastmod>${entry.updated}</lastmod></url>`).join('\n')}
+${unique.map(entry => `  <url><loc>${SITE_URL}${entry.path}</loc>${entry.updated ? `<lastmod>${entry.updated}</lastmod>` : ''}</url>`).join('\n')}
 </urlset>
 `;
   write('sitemap.xml', xml);
@@ -357,7 +267,7 @@ validate(data);
 generateHome(data);
 generateGiants(data);
 generateWatchNotes(data);
-generateArticlesIndex(data);
+updateArticleIndex(data.articles);
 generateSitemap(data);
 generateFeed(data);
 syncSiteHeaders(ROOT);

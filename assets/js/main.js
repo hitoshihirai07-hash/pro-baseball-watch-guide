@@ -236,7 +236,113 @@ document.addEventListener('DOMContentLoaded', function () {
     });
   }
 
+  function setupArticleIndex(root) {
+    const input = root.querySelector('[data-article-search-input]');
+    const filters = Array.from(root.querySelectorAll('[data-filter]'));
+    const cards = Array.from(root.querySelectorAll('#index-cards article'), element => ({
+      element, text: normalizeSearchText(element.dataset.search)
+    }));
+    const pages = root.querySelector('#index-pages');
+    const reset = root.querySelector('#index-reset');
+    const count = root.querySelector('#index-count');
+    const pageSize = 20;
+    let group, page;
+
+    function save(method) {
+      const params = new URLSearchParams();
+      if (input.value) params.set('q', input.value);
+      if (group !== 'all') params.set('category', group);
+      if (page > 1) params.set('page', page);
+      const url = new URL(location.href);
+      url.hash = params.toString();
+      if (url.href !== location.href) history[method](null, '', url);
+    }
+
+    function pageButton(label, target, disabled, current) {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.textContent = label;
+      button.disabled = disabled;
+      if (current) button.setAttribute('aria-current', 'page');
+      button.addEventListener('click', () => {
+        page = target;
+        render();
+        save('pushState');
+        root.querySelector('#index-results').focus();
+      });
+      pages.append(button);
+    }
+
+    function render() {
+      const q = normalizeSearchText(input.value);
+      const matched = cards.filter(({element, text}) =>
+        (group === 'all' || group === element.dataset.group) && text.includes(q));
+      const last = Math.ceil(matched.length / pageSize);
+      page = Math.max(1, Math.min(page, last));
+      const start = (page - 1) * pageSize;
+      const shown = new Set(matched.slice(start, start + pageSize));
+      cards.forEach(card => { card.element.hidden = !shown.has(card); });
+      filters.forEach(button => button.setAttribute('aria-pressed', String(group === button.dataset.filter)));
+      count.textContent = matched.length
+        ? `全${cards.length}件中、該当${matched.length}件（${start + 1}〜${start + shown.size}件を表示）`
+        : `全${cards.length}件中、条件に該当する記事はありません。`;
+      reset.hidden = matched.length > 0;
+      pages.replaceChildren();
+      pages.hidden = last < 2;
+      if (last > 1) {
+        pageButton('前へ', page - 1, page === 1);
+        for (let n = 1; n <= last; n++) pageButton(String(n), n, false, n === page);
+        pageButton('次へ', page + 1, page === last);
+      }
+    }
+
+    function restore() {
+      const hash = location.hash.slice(1);
+      const params = new URLSearchParams(hash);
+      const category = params.get('category') || hash;
+      group = filters.some(button => button.dataset.filter === category) ? category : 'all';
+      input.value = params.get('q') || '';
+      const requested = Number(params.get('page'));
+      page = Number.isSafeInteger(requested) ? requested : 1;
+      render();
+    }
+
+    function apply(method) {
+      page = 1;
+      render();
+      save(method);
+    }
+    filters.forEach(button => button.addEventListener('click', () => {
+      group = button.dataset.filter;
+      apply('pushState');
+    }));
+    input.addEventListener('input', () => apply('replaceState'));
+    root.querySelector('[data-article-search-clear]').addEventListener('click', () => {
+      input.value = '';
+      apply('pushState');
+      input.focus();
+    });
+    root.querySelectorAll('[data-search-suggestion]').forEach(button => button.addEventListener('click', () => {
+      input.value = button.dataset.searchSuggestion;
+      apply('pushState');
+      input.focus();
+    }));
+    reset.addEventListener('click', () => {
+      input.value = '';
+      group = 'all';
+      apply('pushState');
+      input.focus();
+    });
+    root.querySelectorAll('[data-index-controls]').forEach(element => { element.hidden = false; });
+    window.addEventListener('hashchange', restore);
+    window.addEventListener('pageshow', restore);
+    restore();
+  }
+
   function loadArticleData() {
+    const index = document.getElementById('article-index');
+    if (index) setupArticleIndex(index);
+    if (!document.querySelector('[data-article-search]')) return;
     fetch('/data/articles.json', { cache: 'no-cache' })
       .then(function (response) {
         if (!response.ok) throw new Error('記事データを取得できませんでした。');
