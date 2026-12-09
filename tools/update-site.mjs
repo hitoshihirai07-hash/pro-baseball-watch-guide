@@ -201,6 +201,7 @@ function generateSitemap(data) {
   const latestGiantsNote = latestGiantsWatchNotes(data, 1)[0];
   const staticPages = [
     { path: '/', updated: latestNote?.updated || data.updated },
+    { path: '/bench-first/' },
     { path: '/giants/', updated: latestGiantsNote?.updated || data.updated },
     { path: '/articles/', updated: data.updated },
     { path: '/watch-notes/', updated: latestNote?.updated || data.updated },

@@ -49,6 +49,7 @@ function localTargetExists(value, sourceFile) {
   }
   if (url.origin !== SITE_ORIGIN || url.pathname.startsWith('/cdn-cgi/')) return true;
   if ((url.pathname === '/player-lens' || url.pathname.startsWith('/player-lens/')) && fs.existsSync(PLAYER_LENS_PROXY_PATH)) return true;
+  if ((url.pathname === '/bench-first' || url.pathname.startsWith('/bench-first/')) && fs.existsSync(path.join(ROOT, 'functions/bench-first/[[path]].js'))) return true;
   return targetCandidates(url.pathname).some((candidate) => fs.existsSync(path.join(ROOT, candidate)));
 }
 

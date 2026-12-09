@@ -13,7 +13,7 @@ export const SITE_HEADER_STYLE = `<style id="${SITE_HEADER_STYLE_ID}">
 .pbwg-common-header a:focus-visible{outline:2px solid #c9481d;outline-offset:2px}
 @media(max-width:820px){.pbwg-common-header .pbwg-common-inner{align-items:flex-start;flex-direction:column;gap:12px}.pbwg-common-header .pbwg-common-nav{width:100%}.pbwg-common-header .pbwg-common-link{background:#fff;font-size:14.08px}.pbwg-common-header .pbwg-common-link.active,.pbwg-common-header .pbwg-common-link:hover{background:#fff1d6}}
 </style>`;
-export const SITE_MENU = Object.freeze([['/','トップ'],['/giants/','巨人の今'],['/articles/','記事一覧'],['/watch-notes/','観戦メモ'],['/about','このサイトについて'],['/contact','お問い合わせ']]);
+export const SITE_MENU = Object.freeze([['/','トップ'],['/giants/','巨人の今'],['/articles/','記事一覧'],['/watch-notes/','観戦メモ'],['/player-lens/','Player Lens'],['/bench-first/','ベンチからの一手'],['/about','このサイトについて'],['/contact','お問い合わせ']]);
 export function pageRoute(file) {
   if (file === 'index.html') return '/';
   if (file.endsWith('/index.html')) return '/' + file.slice(0, -'index.html'.length);
