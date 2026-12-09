@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T10:41:07.545Z",
+  "generatedAt": "2026-12-09T08:24:35.208Z",
   "status": "ok",
   "summary": {
-    "pages": 110,
-    "articles": 98,
+    "pages": 111,
+    "articles": 99,
     "watchNotes": 49,
     "errors": 0,
     "warnings": 0
@@ -13,7 +13,7 @@
     {
       "label": "内部リンク・画像・CSS・JavaScript",
       "status": "ok",
-      "detail": "110ページの参照先を確認しました。",
+      "detail": "111ページの参照先を確認しました。",
       "count": 0,
       "samples": []
     },
@@ -27,7 +27,7 @@
     {
       "label": "記事データとHTML",
       "status": "ok",
-      "detail": "98件の記事データとHTMLを照合しました。",
+      "detail": "99件の記事データとHTMLを照合しました。",
       "count": 0,
       "samples": []
     },
@@ -41,7 +41,7 @@
     {
       "label": "title・description・canonical",
       "status": "ok",
-      "detail": "108ページの基本メタ情報を確認しました。",
+      "detail": "109ページの基本メタ情報を確認しました。",
       "count": 0,
       "samples": []
     },
@@ -55,7 +55,7 @@
     {
       "label": "サイトマップ",
       "status": "ok",
-      "detail": "98件の記事URLを確認しました。",
+      "detail": "99件の記事URLを確認しました。",
       "count": 0,
       "samples": []
     },

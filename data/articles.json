@@ -3742,6 +3742,40 @@
       "sitemap": true
     },
     {
+      "type": "article",
+      "path": "/articles/geneki-draft-2026-results",
+      "source": "articles/geneki-draft-2026-results.html",
+      "slug": "geneki-draft-2026-results",
+      "title": "【2026年現役ドラフト結果】12球団の獲得・移籍選手一覧｜巨人の補強と2027年への期待",
+      "listTitle": "【2026年現役ドラフト結果】12球団の獲得・移籍選手一覧｜巨人の補強と2027年への期待",
+      "description": "2026年12月9日に開催されたプロ野球の現役ドラフト結果を12球団別に紹介。巨人が獲得した小森航大郎と広島へ移籍する泉圭輔の成績、第2巡目の結果、2027年への期待をまとめます。",
+      "listDescription": "2026年現役ドラフトの12球団の獲得・移籍選手を一覧で紹介。巨人の小森航大郎獲得、泉圭輔の広島移籍と2027年への期待を考えます。",
+      "category": "移籍情報",
+      "group": "watch-guide",
+      "published": "2026-12-09",
+      "updated": "2026-12-09",
+      "keywords": [
+        "現役ドラフト2026 結果",
+        "現役ドラフト 2026 巨人",
+        "現役ドラフト 移籍選手一覧",
+        "現役ドラフト 2巡目",
+        "小森航大郎",
+        "泉圭輔",
+        "12球団",
+        "2027年"
+      ],
+      "tags": [
+        "active-draft"
+      ],
+      "badges": [
+        "2026年",
+        "現役ドラフト",
+        "12球団"
+      ],
+      "search": true,
+      "sitemap": true
+    },
+    {
       "type": "recommendation",
       "path": "/articles/baseball-watching-useful-goods",
       "source": "articles/baseball-watching-useful-goods.html",
@@ -3867,40 +3901,6 @@
       "search": true,
       "sitemap": true,
       "order": 0
-    },
-    {
-      "type": "article",
-      "path": "/articles/geneki-draft-2026-results",
-      "source": "articles/geneki-draft-2026-results.html",
-      "slug": "geneki-draft-2026-results",
-      "title": "【2026年現役ドラフト結果】12球団の獲得・移籍選手一覧｜巨人の補強と2027年への期待",
-      "listTitle": "【2026年現役ドラフト結果】12球団の獲得・移籍選手一覧｜巨人の補強と2027年への期待",
-      "description": "2026年12月9日に開催されたプロ野球の現役ドラフト結果を12球団別に紹介。巨人が獲得した小森航大郎と広島へ移籍する泉圭輔の成績、第2巡目の結果、2027年への期待をまとめます。",
-      "listDescription": "2026年現役ドラフトの12球団の獲得・移籍選手を一覧で紹介。巨人の小森航大郎獲得、泉圭輔の広島移籍と2027年への期待を考えます。",
-      "category": "移籍情報",
-      "group": "watch-guide",
-      "published": "2026-12-09",
-      "updated": "2026-12-09",
-      "keywords": [
-        "現役ドラフト2026 結果",
-        "現役ドラフト 2026 巨人",
-        "現役ドラフト 移籍選手一覧",
-        "現役ドラフト 2巡目",
-        "小森航大郎",
-        "泉圭輔",
-        "12球団",
-        "2027年"
-      ],
-      "tags": [
-        "active-draft"
-      ],
-      "badges": [
-        "2026年",
-        "現役ドラフト",
-        "12球団"
-      ],
-      "search": true,
-      "sitemap": true
     }
   ]
 }
