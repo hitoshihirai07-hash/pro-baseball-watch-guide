@@ -19,6 +19,28 @@
   gtag('js', new Date());
   gtag('config', 'G-RKRFYZS2YV');
   window.__pbwgGa4Configured = true;
+  document.addEventListener('click', function (event) {
+    const link = event.target.closest?.('a[href="/bench-first/"]');
+    if (!link) return;
+    const params = {
+      send_to: 'G-RKRFYZS2YV',
+      link_position: link.closest('nav') ? 'navigation' : link.closest('.hero-actions') ? 'hero' : 'other'
+    };
+    if (!event.defaultPrevented && !event.metaKey && !event.ctrlKey && !event.shiftKey &&
+        !event.altKey && event.button === 0 && (!link.target || link.target === '_self')) {
+      event.preventDefault();
+      let pending = true;
+      const navigate = () => {
+        if (!pending) return;
+        pending = false;
+        location.assign(link.href);
+      };
+      setTimeout(navigate, 350);
+      params.event_callback = navigate;
+      params.event_timeout = 300;
+    }
+    gtag('event', 'game_entry_click', params);
+  });
 </script>
 
 <meta content="18bkD956Gj3a_2GBjRWH7bKFoSrDXwbM0oE8xLWH1KE" name="google-site-verification"/>
