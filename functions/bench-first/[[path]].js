@@ -14,7 +14,7 @@ export async function onRequest({ request }) {
   const upstream = new URL(ORIGIN);
   upstream.pathname = url.pathname.slice(PREFIX.length);
   upstream.search = url.search;
-  const headers = new Headers();
+  const headers = new Headers({ 'X-Bench-First-Proxy': '1' });
   for (const name of ['If-None-Match', 'If-Modified-Since', 'Range']) {
     if (request.headers.has(name)) headers.set(name, request.headers.get(name));
   }
