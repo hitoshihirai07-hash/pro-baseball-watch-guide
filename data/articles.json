@@ -1,7 +1,7 @@
 {
   "site": "プロ野球観戦メモ",
   "baseUrl": "https://pro-baseball-watch-guide.com",
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "articles": [
     {
       "type": "article",
@@ -3771,6 +3771,40 @@
         "2026年",
         "現役ドラフト",
         "12球団"
+      ],
+      "search": true,
+      "sitemap": true
+    },
+    {
+      "type": "article",
+      "path": "/articles/baseball-watch-bingo",
+      "source": "articles/baseball-watch-bingo.html",
+      "slug": "baseball-watch-bingo",
+      "title": "【無料あり】プロ野球観戦がもっと楽しくなる「観戦ビンゴ」の遊び方＆PDF配布（12球団対応）",
+      "listTitle": "【無料あり】プロ野球観戦がもっと楽しくなる「観戦ビンゴ」の遊び方＆PDF配布（12球団対応）",
+      "description": "12球団対応のプロ野球観戦ビンゴPDFを紹介。無料お試し版と全6枚・遊び方ガイド付き300円の完全版、紙・スマホでの遊び方をまとめます。",
+      "listDescription": "試合中のプレーや球場での出来事で楽しむ観戦ビンゴ。無料版・完全版の違いと紙・スマホでの遊び方を紹介します。",
+      "category": "ゲーム・特集",
+      "group": "watch-guide",
+      "published": "2026-12-10",
+      "updated": "2026-12-10",
+      "keywords": [
+        "プロ野球 観戦 ビンゴ",
+        "野球観戦 ビンゴ",
+        "観戦ビンゴ 無料",
+        "観戦ビンゴ PDF",
+        "野球観戦 子ども",
+        "野球観戦 初心者",
+        "球場",
+        "12球団",
+        "BOOTH",
+        "観戦グッズ"
+      ],
+      "tags": [],
+      "badges": [
+        "観戦ビンゴ",
+        "PDF",
+        "遊び方"
       ],
       "search": true,
       "sitemap": true
