@@ -3810,6 +3810,33 @@
       "sitemap": true
     },
     {
+      "type": "article",
+      "path": "/articles/powerpro-switch-app",
+      "source": "articles/powerpro-switch-app.html",
+      "slug": "powerpro-switch-app",
+      "title": "試合がない日はパワプロで｜じっくり遊ぶ日のSwitch版と、仕事の休憩時間に遊んでいたスマホ版",
+      "listTitle": "試合がない日はパワプロで｜じっくり遊ぶ日のSwitch版と、仕事の休憩時間に遊んでいたスマホ版",
+      "description": "今遊んでいるSwitch版のサクセスとペナント、以前仕事の休憩時間に楽しんだパワプロアプリを紹介。Switch・PS4・スマホの販売形態と料金もまとめます。",
+      "listDescription": "今遊んでいるSwitch版のサクセスとペナント、以前仕事の休憩時間に楽しんだパワプロアプリを紹介。Switch・PS4・スマホの販売形態と料金もまとめます。",
+      "category": "ゲーム・特集",
+      "group": "watch-guide",
+      "published": "2026-12-10",
+      "updated": "2026-12-10",
+      "keywords": [
+        "パワプロ2026-2027",
+        "パワプロアプリ",
+        "PS4",
+        "野球ゲーム"
+      ],
+      "tags": [],
+      "badges": [
+        "パワプロ",
+        "Switch"
+      ],
+      "search": true,
+      "sitemap": true
+    },
+    {
       "type": "recommendation",
       "path": "/articles/baseball-watching-useful-goods",
       "source": "articles/baseball-watching-useful-goods.html",
