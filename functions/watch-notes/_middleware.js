@@ -1,4 +1,4 @@
-const BRIDGE_SCRIPT = "/assets/js/player-lens-watch-note-bridge.js?v=20260822-stage3-links";
+const BRIDGE_SCRIPT = "/assets/js/player-lens-watch-note-bridge.js?v=20261212-player-match-fix";
 
 export async function onRequest(context) {
   const request = context.request;

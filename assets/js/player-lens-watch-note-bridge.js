@@ -59,6 +59,14 @@
       const detected = shortTeam(keyword);
       if (detected) return detected;
     }
+    for (const tag of entry?.tags || []) {
+      const detected = SLUG_TO_TEAM.get(normalize(tag)) || shortTeam(tag);
+      if (detected) return detected;
+    }
+    for (const badge of entry?.badges || []) {
+      const detected = shortTeam(badge);
+      if (detected) return detected;
+    }
     return "";
   }
 
@@ -177,7 +185,7 @@
 
     if (surname && uniqueSurname(pool, player)) {
       if (keywords.includes(surname)) score += 80;
-      if (nextPoints.some((value) => value === surname || value.includes(surname))) score += 50;
+      if (nextPoints.some((value) => value === surname || (surname.length >= 2 && value.includes(surname)))) score += 50;
     }
 
     if (score > 0 && articleTeamMatches(entry, player.team)) score += 10;
@@ -191,15 +199,17 @@
     const nextPoints = (entry?.nextPoints || []).map(normalize);
     const title = normalize(entry?.title || "");
     const descriptions = normalize(`${entry?.description || ""} ${entry?.listDescription || ""}`);
+    const entryTeam = teamFromEntry(entry);
+    const sameOrUnscopedTeam = !entryTeam || !team || entryTeam === team;
     let score = 0;
 
     if (keywords.includes(full)) score += 130;
     if (title.includes(full)) score += 110;
     if (descriptions.includes(full)) score += 90;
     if (nextPoints.some((value) => value.includes(full))) score += 60;
-    if (surname) {
+    if (surname && sameOrUnscopedTeam) {
       if (keywords.includes(surname)) score += 70;
-      if (nextPoints.some((value) => value === surname || value.includes(surname))) score += 40;
+      if (nextPoints.some((value) => value === surname || (surname.length >= 2 && value.includes(surname)))) score += 40;
     }
     if (score > 0 && team && articleTeamMatches(entry, team)) score += 20;
     return score;

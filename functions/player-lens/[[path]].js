@@ -4,7 +4,7 @@ const PLAYER_LENS_ORIGIN = "https://player-lens-pages.pages.dev";
 const PLAYER_LENS_PREFIX = "/player-lens";
 const CANONICAL_ORIGIN = "https://pro-baseball-watch-guide.com";
 const BRIDGE_STYLESHEET = "/assets/css/player-lens-integrated.css?v=20261125-common";
-const WATCH_NOTE_BRIDGE_SCRIPT = "/assets/js/player-lens-watch-note-bridge.js?v=20260822-stage3-links";
+const WATCH_NOTE_BRIDGE_SCRIPT = "/assets/js/player-lens-watch-note-bridge.js?v=20261212-player-match-fix";
 const GA4_MEASUREMENT_ID = "G-RKRFYZS2YV";
 
 const GA4_TAG = `
