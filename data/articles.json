@@ -1,7 +1,7 @@
 {
   "site": "プロ野球観戦メモ",
   "baseUrl": "https://pro-baseball-watch-guide.com",
-  "updated": "2026-12-10",
+  "updated": "2026-12-12",
   "articles": [
     {
       "type": "article",
@@ -3832,6 +3832,52 @@
       "badges": [
         "パワプロ",
         "Switch"
+      ],
+      "search": true,
+      "sitemap": true
+    },
+    {
+      "type": "watch-note",
+      "path": "/watch-notes/giants-2027-watch-plan",
+      "source": "watch-notes/giants-2027-watch-plan.html",
+      "contentSource": "content/watch-notes/giants-2027-watch-plan.json",
+      "slug": "giants-2027-watch-plan",
+      "title": "2027年巨人戦の現地観戦プラン｜狙い目カードとチケット準備の目安",
+      "listTitle": "2027年巨人戦の現地観戦プラン｜狙い目カードとチケット準備の目安",
+      "description": "2027年の巨人戦を現地観戦する方向けに、東京ドームの狙い目カード・交流戦・ひたちなかや北陸など地方開催の宿押さえ、チケット発売時期の目安を整理。開幕戦や人気カードの準備手順がわかります。",
+      "listDescription": "2027年巨人戦の現地観戦に向けて、目的別の狙い目カード、地方開催の宿押さえ、東京ドームのチケット発売時期の目安を整理します。",
+      "category": "観戦メモ",
+      "group": "watch-notes",
+      "published": "2026-12-12",
+      "updated": "2026-12-12",
+      "keywords": [
+        "巨人 2027 観戦 計画",
+        "東京ドーム 巨人 チケット いつから",
+        "巨人 地方開催 2027 観戦",
+        "2027年 巨人 観戦プラン",
+        "巨人 交流戦 2027 東京ドーム",
+        "ひたちなか 巨人 2027",
+        "新潟 巨人 戦 2027"
+      ],
+      "tags": [
+        "giants",
+        "season-preview"
+      ],
+      "badges": [
+        "巨人",
+        "2027年日程",
+        "現地観戦"
+      ],
+      "articleType": "チーム・起用・戦い方について感じたこと",
+      "nextPoints": [
+        "開幕戦・阪神戦・GW・交流戦から目的に合う2〜3カードに絞る",
+        "地方開催や遠征はキャンセル無料の宿を先に仮押さえしておく",
+        "開幕・序盤は1月下旬〜2月中旬、以降は試合約2か月前を目安に動く"
+      ],
+      "nextPointLabels": [
+        "日程選びのポイント",
+        "地方開催・遠征のコツ",
+        "チケット準備の目安"
       ],
       "search": true,
       "sitemap": true
