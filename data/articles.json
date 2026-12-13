@@ -1,8 +1,42 @@
 {
   "site": "プロ野球観戦メモ",
   "baseUrl": "https://pro-baseball-watch-guide.com",
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "articles": [
+    {
+      "type": "article",
+      "path": "/articles/baseball-visitor-seat-first-time-guide",
+      "source": "articles/baseball-visitor-seat-first-time-guide.html",
+      "slug": "baseball-visitor-seat-first-time-guide",
+      "title": "【プロ野球初観戦】ビジター席は私服でも大丈夫？服装・一人観戦・応援マナーを解説",
+      "listTitle": "【プロ野球初観戦】ビジター席は私服でも大丈夫？服装・一人観戦・応援マナーを解説",
+      "description": "プロ野球のビジター席は私服でも大丈夫？ユニフォームなし・一人観戦・応援歌を知らない場合の楽しみ方や、座ったまま観戦する際の注意点、避けたいNG行動を初心者向けに解説します。",
+      "listDescription": "ビジター席に私服で行くときの注意点や、一人で応援歌を知らなくても楽しめる過ごし方、座って観戦したい場合の席選びを紹介します。",
+      "category": "初観戦",
+      "group": "watch-guide",
+      "published": "2026-12-13",
+      "updated": "2026-12-13",
+      "keywords": [
+        "ビジター席 私服",
+        "ビジター席 初めて",
+        "ビジター席 一人",
+        "ビジター応援席",
+        "ユニフォームなし",
+        "応援歌 知らない",
+        "座ったまま",
+        "服装",
+        "応援マナー",
+        "ひとり観戦",
+        "初心者"
+      ],
+      "tags": [],
+      "badges": [
+        "初観戦",
+        "ビジター席"
+      ],
+      "search": true,
+      "sitemap": true
+    },
     {
       "type": "article",
       "path": "/articles/fa-compensation-protect-2026",
