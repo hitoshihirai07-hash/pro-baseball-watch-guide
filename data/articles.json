@@ -1,7 +1,7 @@
 {
   "site": "プロ野球観戦メモ",
   "baseUrl": "https://pro-baseball-watch-guide.com",
-  "updated": "2026-12-13",
+  "updated": "2026-12-15",
   "articles": [
     {
       "type": "article",
@@ -3913,6 +3913,53 @@
         "日程選びのポイント",
         "地方開催・遠征のコツ",
         "チケット準備の目安"
+      ],
+      "search": true,
+      "sitemap": true
+    },
+    {
+      "type": "watch-note",
+      "path": "/watch-notes/sakamoto-career-doubles-2027",
+      "source": "watch-notes/sakamoto-career-doubles-2027.html",
+      "contentSource": "content/watch-notes/sakamoto-career-doubles-2027.json",
+      "slug": "sakamoto-career-doubles-2027",
+      "title": "【2027年巨人】坂本勇人の通算二塁打は歴代2位｜立浪和義の最多記録まであと13本、記録更新への期待",
+      "listTitle": "【2027年巨人】坂本勇人の通算二塁打は歴代2位｜立浪和義の最多記録まであと13本、記録更新への期待",
+      "description": "2026年終了時点で坂本勇人の通算二塁打は474本。立浪和義の歴代最多記録まであと13本、単独最多まであと14本。歴代ランキングや年度別成績を振り返り、2027年の記録更新への期待を考察します。",
+      "listDescription": "坂本勇人の通算474二塁打と歴代最多記録までの残り本数、年度別成績の推移から2027年の注目点を考えます。",
+      "category": "観戦メモ",
+      "group": "watch-notes",
+      "published": "2026-12-15",
+      "updated": "2026-12-15",
+      "keywords": [
+        "坂本勇人",
+        "坂本勇人 二塁打",
+        "坂本勇人 通算二塁打",
+        "プロ野球 二塁打 歴代",
+        "立浪和義",
+        "坂本勇人 2500安打",
+        "2027年 巨人"
+      ],
+      "tags": [
+        "giants",
+        "player-usage",
+        "milestone"
+      ],
+      "badges": [
+        "巨人",
+        "坂本勇人",
+        "節目の記録"
+      ],
+      "articleType": "選手について感じたこと",
+      "nextPoints": [
+        "立浪和義の487本まで13本、単独最多まで14本の二塁打の積み重ね",
+        "スタメンや代打での出場機会、戦力としての打撃",
+        "2500安打と500二塁打への歩み"
+      ],
+      "nextPointLabels": [
+        "二塁打の歴代記録",
+        "松井新監督のもとでの起用",
+        "今後の節目"
       ],
       "search": true,
       "sitemap": true
