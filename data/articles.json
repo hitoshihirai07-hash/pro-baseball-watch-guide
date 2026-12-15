@@ -3965,6 +3965,54 @@
       "sitemap": true
     },
     {
+      "type": "watch-note",
+      "path": "/watch-notes/npb-2000-hits-by-position-2026",
+      "source": "watch-notes/npb-2000-hits-by-position-2026.html",
+      "contentSource": "content/watch-notes/npb-2000-hits-by-position-2026.json",
+      "slug": "npb-2000-hits-by-position-2026",
+      "title": "【2026年終了時点】プロ野球2000安打達成者は何人？守備位置別に見る歴代56人の記録",
+      "listTitle": "【2026年終了時点】プロ野球2000安打達成者は何人？守備位置別に見る歴代56人の記録",
+      "description": "NPB通算2000安打達成者は歴代56人。捕手・一塁手・二塁手・三塁手・遊撃手・外野手・DH別に達成者を紹介。ポジション転向と通算記録の関係、2027年の丸佳浩・菊池涼介にも注目します。",
+      "listDescription": "NPB通算2000安打達成者56人を主な守備位置別に分類。捕手・二遊間の記録やポジション転向、2027年の注目選手について考えます。",
+      "category": "観戦メモ",
+      "group": "watch-notes",
+      "published": "2026-12-15",
+      "updated": "2026-12-15",
+      "keywords": [
+        "プロ野球 2000本安打 達成者",
+        "2000安打 ポジション別",
+        "2000本安打 捕手",
+        "2000本安打 二塁手",
+        "2000本安打 遊撃手",
+        "2000本安打 歴代一覧",
+        "丸佳浩 2000安打",
+        "菊池涼介 2000安打"
+      ],
+      "tags": [
+        "player-usage",
+        "other",
+        "milestone"
+      ],
+      "badges": [
+        "2000安打",
+        "歴代記録",
+        "2027年展望"
+      ],
+      "articleType": "選手について感じたこと",
+      "nextPoints": [
+        "捕手や二遊間の選手が守備と打撃を両立しながら積み重ねる記録",
+        "丸佳浩の残り44安打、菊池涼介の残り102安打への歩み",
+        "セ・リーグのDH制導入後の出場機会とポジション転向"
+      ],
+      "nextPointLabels": [
+        "守備位置と記録",
+        "2000安打への挑戦",
+        "DH制と起用"
+      ],
+      "search": true,
+      "sitemap": true
+    },
+    {
       "type": "recommendation",
       "path": "/articles/baseball-watching-useful-goods",
       "source": "articles/baseball-watching-useful-goods.html",
