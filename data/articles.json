@@ -1,7 +1,7 @@
 {
   "site": "プロ野球観戦メモ",
   "baseUrl": "https://pro-baseball-watch-guide.com",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "articles": [
     {
       "type": "article",
@@ -4008,6 +4008,56 @@
         "守備位置と記録",
         "2000安打への挑戦",
         "DH制と起用"
+      ],
+      "search": true,
+      "sitemap": true
+    },
+    {
+      "type": "watch-note",
+      "path": "/watch-notes/giants-uniform-numbers-history",
+      "source": "watch-notes/giants-uniform-numbers-history.html",
+      "contentSource": "content/watch-notes/giants-uniform-numbers-history.json",
+      "slug": "giants-uniform-numbers-history",
+      "title": "【巨人】背番号にはどんな意味がある？歴代の主な選手と受け継がれる番号の歴史",
+      "listTitle": "【巨人】背番号にはどんな意味がある？歴代の主な選手と受け継がれる番号の歴史",
+      "description": "巨人の永久欠番6つと、背番号6・7・10・18・24・25・55を背負った歴代の主な選手を紹介。エースナンバー18の継承や、松井秀喜が特別な番号にした55の歴史を振り返ります。",
+      "listDescription": "巨人の永久欠番と歴代の主な選手を一覧で紹介。エースの18番や松井秀喜の55番を、次に誰が受け継ぐのか考えます。",
+      "category": "観戦メモ",
+      "group": "watch-notes",
+      "published": "2026-12-16",
+      "updated": "2026-12-16",
+      "keywords": [
+        "巨人 背番号 歴代",
+        "巨人 永久欠番",
+        "巨人 背番号 意味",
+        "巨人 背番号18",
+        "巨人 背番号55",
+        "巨人 背番号7",
+        "松井秀喜",
+        "坂本勇人",
+        "高橋由伸",
+        "織田翔希"
+      ],
+      "tags": [
+        "giants",
+        "player-usage",
+        "giants-ob"
+      ],
+      "badges": [
+        "巨人",
+        "背番号",
+        "永久欠番"
+      ],
+      "articleType": "チーム・起用・戦い方について感じたこと",
+      "nextPoints": [
+        "戸郷翔征が20番を背負って先発陣をどう引っ張るか",
+        "7番をつける姿も見てみたい石塚裕惺の打撃と守備",
+        "泉口友汰が背番号35で見せる遊撃守備と打席での対応"
+      ],
+      "nextPointLabels": [
+        "次のエース",
+        "期待の若手",
+        "正遊撃手"
       ],
       "search": true,
       "sitemap": true
