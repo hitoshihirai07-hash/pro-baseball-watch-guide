@@ -1,8 +1,39 @@
 {
   "site": "プロ野球観戦メモ",
   "baseUrl": "https://pro-baseball-watch-guide.com",
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "articles": [
+    {
+      "type": "article",
+      "path": "/articles/baseball-fan-profile-guide",
+      "source": "articles/baseball-fan-profile-guide.html",
+      "slug": "baseball-fan-profile-guide",
+      "title": "推し選手のどこが好き？ 野球の話が広がる自己紹介の書き方｜プロ野球ファン履歴書メーカー",
+      "listTitle": "推し選手のどこが好き？ 野球の話が広がる自己紹介の書き方｜プロ野球ファン履歴書メーカー",
+      "description": "XやThreadsで野球ファンに自己紹介するとき、贔屓球団や選手名に何を添える？ 推し選手の好きなプレー、忘れられない試合の一場面、次の試合の楽しみから、話が広がる自己紹介の書き方を考えます。",
+      "listDescription": "推し選手の好きなプレー、球場で忘れられない一場面、次の試合の楽しみ。贔屓球団と選手名に何を添えると、野球の話が広がるでしょうか。",
+      "category": "自己紹介",
+      "group": "watch-guide",
+      "published": "2026-12-17",
+      "updated": "2026-12-17",
+      "keywords": [
+        "プロ野球ファン履歴書メーカー",
+        "自己紹介カード",
+        "野球ファン",
+        "推し選手",
+        "観戦スタイル",
+        "思い出の試合",
+        "X",
+        "Threads"
+      ],
+      "tags": [],
+      "badges": [
+        "自己紹介",
+        "推し選手"
+      ],
+      "search": true,
+      "sitemap": true
+    },
     {
       "type": "article",
       "path": "/articles/baseball-visitor-seat-first-time-guide",
