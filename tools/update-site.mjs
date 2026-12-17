@@ -202,6 +202,7 @@ function generateSitemap(data) {
   const staticPages = [
     { path: '/', updated: latestNote?.updated || data.updated },
     { path: '/bench-first/' },
+    { path: '/fan-card/' },
     { path: '/giants/', updated: latestGiantsNote?.updated || data.updated },
     { path: '/articles/', updated: data.updated },
     { path: '/watch-notes/', updated: latestNote?.updated || data.updated },

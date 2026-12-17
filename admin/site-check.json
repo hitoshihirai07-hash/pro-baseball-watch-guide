@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T10:08:10.188Z",
+  "generatedAt": "2026-12-17T10:02:41.810Z",
   "status": "ok",
   "summary": {
-    "pages": 118,
+    "pages": 119,
     "articles": 106,
     "watchNotes": 53,
     "errors": 0,
@@ -13,7 +13,7 @@
     {
       "label": "内部リンク・画像・CSS・JavaScript",
       "status": "ok",
-      "detail": "118ページの参照先を確認しました。",
+      "detail": "119ページの参照先を確認しました。",
       "count": 0,
       "samples": []
     },
@@ -41,7 +41,7 @@
     {
       "label": "title・description・canonical",
       "status": "ok",
-      "detail": "116ページの基本メタ情報を確認しました。",
+      "detail": "117ページの基本メタ情報を確認しました。",
       "count": 0,
       "samples": []
     },
