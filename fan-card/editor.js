@@ -18,12 +18,6 @@ const teams = [
   ['all','12球団好き・指定なし','','#153e44','#efb846','#112d34']
 ].map(([id,short,name,dark,accent,ink,park])=>({id,short,name,dark,accent,ink,park}));
 
-const sample = [
-  ['推し選手','坂本勇人・吉川尚輝'],['期待の若手','石塚裕惺'],
-  ['観戦スタイル','現地観戦・ネット配信'],['思い出の試合','父と行った東京ドーム。9回裏の逆転打に二人で飛び上がった！'],
-  ['ひとこと','他球団ファンも大歓迎です！']
-];
-
 function choice(parent, type, value, label, color) {
   const item = document.createElement('label');
   item.className = 'choice';
@@ -79,12 +73,14 @@ for (const field of fields) {
   update();
 }
 const value = id => $(id).value.trim().replace(/\s+/gu,' ');
-const canvas = document.createElement('canvas');
+// Chromium may defer HTMLCanvasElement.toBlob for seconds when the preview is hidden.
+const canvas = typeof OffscreenCanvas !== 'undefined' && OffscreenCanvas.prototype.convertToBlob
+  ? new OffscreenCanvas(1080, 1350) : document.createElement('canvas');
 canvas.width = 1080;
 canvas.height = 1350;
 let imageURL, file, revision = 0;
 
-function render() {
+async function render() {
   const current = ++revision;
   const selected = document.querySelector('#clubs :checked');
   const team = teams.find(t=>t.id===selected?.value) || teams.at(-1);
@@ -97,33 +93,44 @@ function render() {
     ['きっかけ',value('start')],['思い出の試合',value('memory')],
     ['今季の楽しみ',value('season')],['ひとこと',value('message')]
   ].filter(([,v])=>v);
-  const demo = !selected && !name && !years && !rows.length;
+  const empty = !selected && !name && !years && !rows.length;
   $('actions').hidden = true;
   $('manual').hidden = true;
   $('notice').textContent = '';
-  $('hint').textContent = demo ? '見本です。球団を選ぶか、好きな項目を入力してください。' : '';
-  $('mode').textContent = demo ? '完成見本' : '1080 × 1350 px';
-  $('example').textContent = demo ? '見本を見る' : 'カードを見る';
+  $('hint').textContent = empty ? '球団を選ぶか、項目を入力するとカードが表示されます。' : '';
+  $('mode').textContent = empty ? '' : '1080 × 1350 px';
   $('data').href = '/player-lens/teams'+(team.name ? '/'+team.id : '');
   $('data').textContent = team.name ? team.short+'の選手成績' : '球団別の選手成績';
-  drawTicket(canvas, demo ? teams[0] : team, demo ? 'そら' : name, demo ? '12年' : years, demo ? sample : rows);
-  canvas.toBlob(blob=>{
-    if (current !== revision) return;
-    if (!blob) {
-      $('hint').textContent = '画像を生成できませんでした。別のブラウザでお試しください。';
-      return;
-    }
+  if (empty) {
     if (imageURL) URL.revokeObjectURL(imageURL);
-    imageURL = URL.createObjectURL(blob);
-    $('ticket').alt = demo ? '巨人ファンの履歴書の完成見本' :
-      ['プロ野球ファン履歴書',team.name,name,years,...rows.map(row=>row.join(' '))].filter(Boolean).join('、');
-    $('ticket').src = $('mini').src = imageURL;
-    if (demo) return;
-    $('save').href = imageURL;
-    file = new File([blob],'baseball-fan-card.png',{type:'image/png'});
-    $('share').hidden = !(navigator.share && navigator.canShare?.({files:[file]}));
-    $('actions').hidden = false;
-  },'image/png');
+    imageURL = file = null;
+    $('save').removeAttribute('href');
+    $('ticket').alt = '';
+    for (const image of [$('ticket'), $('mini')]) {
+      image.hidden = true;
+      image.removeAttribute('src');
+    }
+    canvas.getContext('2d').clearRect(0, 0, canvas.width, canvas.height);
+    return;
+  }
+  drawTicket(canvas, team, name, years, rows);
+  const blob = await (canvas.convertToBlob
+    ? canvas.convertToBlob({type:'image/png'}).catch(()=>null)
+    : new Promise(resolve=>canvas.toBlob(resolve,'image/png')));
+  if (current !== revision) return;
+  if (!blob) {
+    $('hint').textContent = '画像を生成できませんでした。別のブラウザでお試しください。';
+    return;
+  }
+  if (imageURL) URL.revokeObjectURL(imageURL);
+  imageURL = URL.createObjectURL(blob);
+  $('ticket').alt = ['プロ野球ファン履歴書',team.name,name,years,...rows.map(row=>row.join(' '))].filter(Boolean).join('、');
+  $('ticket').src = $('mini').src = imageURL;
+  $('ticket').hidden = $('mini').hidden = false;
+  $('save').href = imageURL;
+  file = new File([blob],'baseball-fan-card.png',{type:'image/png'});
+  $('share').hidden = !(navigator.share && navigator.canShare?.({files:[file]}));
+  $('actions').hidden = false;
 }
 
 let frame;
@@ -144,14 +151,12 @@ $('clear').onclick = ()=>{
 };
 
 let returnTo;
-for (const link of [$('show'),$('example')]) {
-  link.onclick = event=>{
-    event.preventDefault();
-    returnTo = window.scrollY;
-    $('preview').focus({preventScroll:true});
-    $('preview').scrollIntoView();
-  };
-}
+$('show').onclick = event=>{
+  event.preventDefault();
+  returnTo = window.scrollY;
+  $('preview').focus({preventScroll:true});
+  $('preview').scrollIntoView();
+};
 $('back').onclick = ()=>{
   if (returnTo != null && matchMedia('(max-width:820px)').matches) {
     window.scrollTo(0,returnTo);

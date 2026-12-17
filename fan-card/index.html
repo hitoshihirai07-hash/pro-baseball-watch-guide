@@ -14,7 +14,7 @@
 <meta property="og:type" content="website">
 <link rel="icon" href="/assets/images/favicon.svg">
 <link rel="stylesheet" href="./style.css">
-<script type="module" src="./editor.js"></script>
+<script type="module" src="./editor.js?v=2"></script>
 <style id="pbwg-common-header-style">
 .pbwg-common-header,.pbwg-common-header *{box-sizing:border-box}
 .pbwg-common-header{position:static;width:100%;margin:0;padding:0;border:0;border-bottom:1px solid #eadfcf;background:rgba(255,250,241,.94);color:#233044;font-family:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;font-size:16px;line-height:1.85;text-align:left}
@@ -57,7 +57,7 @@
   <noscript>カードの作成にはJavaScriptを有効にしてください。</noscript>
   <div class="workspace">
     <div id="editor">
-      <p class="mobile-lead">12球団対応・無料・登録不要　<a href="#preview" id="example">見本を見る</a></p>
+      <p class="mobile-lead">12球団対応・無料・登録不要</p>
       <fieldset>
         <legend><b>01</b>贔屓球団</legend>
         <p>すべて任意。球団ごとに色が変わります。</p>
@@ -65,36 +65,36 @@
       </fieldset>
       <fieldset>
         <legend><b>02</b>基本プロフィール</legend>
-        <label>ニックネーム<input id="nickname" maxlength="16" placeholder="そら"></label>
-        <label>ファン歴<input id="years" maxlength="14" placeholder="12年、子どもの頃から など"></label>
+        <label>ニックネーム<input id="nickname" maxlength="16"></label>
+        <label>ファン歴<input id="years" maxlength="14"></label>
       </fieldset>
       <fieldset>
         <legend><b>03</b>好きな選手</legend>
         <p>複数の選手は「・」などで区切ってください。</p>
-        <label>推し選手<input id="players" maxlength="36" placeholder="坂本勇人・吉川尚輝"></label>
-        <label>期待の若手<input id="rookies" maxlength="24" placeholder="石塚裕惺"></label>
-        <label>好きなOB<input id="legends" maxlength="24" placeholder="松井秀喜"></label>
+        <label>推し選手<input id="players" maxlength="36"></label>
+        <label>期待の若手<input id="rookies" maxlength="24"></label>
+        <label>好きなOB<input id="legends" maxlength="24"></label>
       </fieldset>
       <fieldset>
         <legend><b>04</b>観戦スタイル</legend>
-        <label>よく行く球場<input id="park" list="parks" maxlength="26" placeholder="球場を選択、または自由入力"></label>
+        <label>よく行く球場<input id="park" list="parks" maxlength="26"></label>
         <datalist id="parks"></datalist>
         <p>当てはまるものをいくつでも選べます。</p>
         <div id="styles"></div>
-        <label>その他<input id="other" maxlength="20" placeholder="スコアをつけながら観戦"></label>
+        <label>その他<input id="other" maxlength="20"></label>
       </fieldset>
       <fieldset>
         <legend><b>05</b>思い出とひとこと</legend>
         <p>空欄はカードに表示されません。改行は空白になります。</p>
-        <label>ファンになったきっかけ<textarea id="start" rows="2" maxlength="36" placeholder="父と初めて行った東京ドーム"></textarea></label>
-        <label>思い出の試合<textarea id="memory" rows="3" maxlength="64" placeholder="初観戦で見た、9回裏の逆転サヨナラホームラン！"></textarea></label>
-        <label>今季の楽しみ<textarea id="season" rows="2" maxlength="36" placeholder="若手野手のレギュラー争い"></textarea></label>
-        <label>ひとこと<textarea id="message" rows="2" maxlength="48" placeholder="他球団ファンも大歓迎です！"></textarea></label>
+        <label>ファンになったきっかけ<textarea id="start" rows="2" maxlength="36"></textarea></label>
+        <label>思い出の試合<textarea id="memory" rows="3" maxlength="64"></textarea></label>
+        <label>今季の楽しみ<textarea id="season" rows="2" maxlength="36"></textarea></label>
+        <label>ひとこと<textarea id="message" rows="2" maxlength="48"></textarea></label>
       </fieldset>
       <p>入力内容はブラウザ内で処理します。サーバーへの送信や下書きの自動保存はありません。公開したくない情報は書かないでください。</p>
       <button type="button" id="clear">入力をリセット</button>
       <div class="dock">
-        <a class="action primary" href="#preview" id="show"><img alt="" id="mini">プレビュー・画像保存 <span aria-hidden="true">↓</span></a>
+        <a class="action primary" href="#preview" id="show"><img alt="" id="mini" hidden>プレビュー・画像保存 <span aria-hidden="true">↓</span></a>
       </div>
     </div>
     <section id="preview" aria-labelledby="preview-title" tabindex="-1">
@@ -102,7 +102,7 @@
         <svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><g transform="rotate(-20 12 12)"><path d="M2 5H22V10a2 2 0 0 0 0 4V19H2V14a2 2 0 0 0 0-4Z"/><path d="M15 5V19" stroke-dasharray="3 2"/></g></svg>
         プレビュー<small id="mode"></small>
       </h2>
-      <img id="ticket" width="1080" height="1350" alt="ファン履歴書の見本">
+      <img id="ticket" width="1080" height="1350" alt="" hidden>
       <p id="hint"></p>
       <div id="actions" hidden>
         <a id="save" class="action primary" download="baseball-fan-card.png">
