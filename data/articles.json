@@ -1,7 +1,7 @@
 {
   "site": "プロ野球観戦メモ",
   "baseUrl": "https://pro-baseball-watch-guide.com",
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "articles": [
     {
       "type": "article",
@@ -4089,6 +4089,53 @@
         "次のエース",
         "期待の若手",
         "正遊撃手"
+      ],
+      "search": true,
+      "sitemap": true
+    },
+    {
+      "type": "watch-note",
+      "path": "/watch-notes/npb-2000-hits-by-high-school-2026",
+      "source": "watch-notes/npb-2000-hits-by-high-school-2026.html",
+      "contentSource": "content/watch-notes/npb-2000-hits-by-high-school-2026.json",
+      "slug": "npb-2000-hits-by-high-school-2026",
+      "title": "【2026年終了時点】プロ野球2000安打達成者の出身高校ランキング｜PL学園が最多の6人、歴代56人を学校別に比較",
+      "listTitle": "【2026年終了時点】プロ野球2000安打達成者の出身高校ランキング｜PL学園が最多の6人、歴代56人を学校別に比較",
+      "description": "NPB通算2000安打を達成した歴代56人の出身校は45校。PL学園の6人、熊本工業の3人をはじめ、複数の達成者を輩出した6校と選手名を紹介。守備位置との関係や丸佳浩、菊池涼介の記録にも注目します。",
+      "listDescription": "2000安打達成者はPL学園が6人、熊本工業が3人。複数の達成者を輩出した6校と、守備位置別の集計から見えた共通点を紹介します。",
+      "category": "観戦メモ",
+      "group": "watch-notes",
+      "published": "2026-12-18",
+      "updated": "2026-12-18",
+      "keywords": [
+        "2000安打 出身高校",
+        "プロ野球 2000本安打 高校別ランキング",
+        "PL学園 2000安打",
+        "熊本工業 2000安打",
+        "2000安打 守備位置別",
+        "丸佳浩 2000安打",
+        "菊池涼介 2000安打"
+      ],
+      "tags": [
+        "player-usage",
+        "other",
+        "milestone"
+      ],
+      "badges": [
+        "2000安打",
+        "出身高校",
+        "歴代記録"
+      ],
+      "articleType": "選手について感じたこと",
+      "nextPoints": [
+        "丸佳浩が千葉経大付出身者初の2000安打まで残り44本",
+        "菊池涼介が武蔵工大二出身者初の2000安打まで残り102本",
+        "浅村栄斗に続く大阪桐蔭出身の2人目は誰になるか"
+      ],
+      "nextPointLabels": [
+        "巨人・丸佳浩",
+        "広島・菊池涼介",
+        "大阪桐蔭の後輩たち"
       ],
       "search": true,
       "sitemap": true
