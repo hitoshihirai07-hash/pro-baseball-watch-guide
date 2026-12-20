@@ -1,7 +1,7 @@
 {
   "site": "プロ野球観戦メモ",
   "baseUrl": "https://pro-baseball-watch-guide.com",
-  "updated": "2026-12-18",
+  "updated": "2026-12-20",
   "articles": [
     {
       "type": "article",
@@ -4136,6 +4136,58 @@
         "巨人・丸佳浩",
         "広島・菊池涼介",
         "大阪桐蔭の後輩たち"
+      ],
+      "search": true,
+      "sitemap": true
+    },
+    {
+      "type": "watch-note",
+      "path": "/watch-notes/2027-rookie-of-the-year-prediction",
+      "source": "watch-notes/2027-rookie-of-the-year-prediction.html",
+      "contentSource": "content/watch-notes/2027-rookie-of-the-year-prediction.json",
+      "slug": "2027-rookie-of-the-year-prediction",
+      "title": "【2027年プロ野球】新人王候補は誰？セ・パ両リーグの有資格者と注目ルーキーから新人王争いを予想",
+      "listTitle": "【2027年プロ野球】新人王候補は誰？セ・パ両リーグの有資格者と注目ルーキーから新人王争いを予想",
+      "description": "2027年のプロ野球新人王候補をセ・パ別に予想。新人王の資格条件と一軍通算成績を確認し、藤澤涼介、角田楓斗、巨人の田和廉やドラフト1位の織田翔希らの出場機会を考えます。",
+      "listDescription": "セの本命は藤澤涼介、パは角田楓斗。巨人の田和廉や小濱佑斗に新人王資格が残る理由と、大穴に選んだ織田翔希への期待をまとめました。",
+      "category": "観戦メモ",
+      "group": "watch-notes",
+      "published": "2026-12-20",
+      "updated": "2026-12-20",
+      "keywords": [
+        "プロ野球 新人王候補 2027",
+        "新人王 資格",
+        "セ・リーグ 新人王予想",
+        "パ・リーグ 新人王予想",
+        "巨人 新人王候補",
+        "織田翔希",
+        "田和廉",
+        "小濱佑斗",
+        "藤澤涼介",
+        "角田楓斗",
+        "伊藤樹",
+        "柴田獅子"
+      ],
+      "tags": [
+        "giants",
+        "player-usage",
+        "other"
+      ],
+      "badges": [
+        "新人王",
+        "セ・パ予想",
+        "2027年展望"
+      ],
+      "articleType": "選手について感じたこと",
+      "nextPoints": [
+        "リードした場面での登板が増え、勝ちパターンに定着できるか",
+        "複数のポジションを守れる強みを生かし、スタメンの機会をつかめるか",
+        "高卒1年目の背番号55が、いつ一軍の先発マウンドに上がるか"
+      ],
+      "nextPointLabels": [
+        "田和廉の登板場面",
+        "小濱佑斗の起用",
+        "織田翔希の一軍デビュー"
       ],
       "search": true,
       "sitemap": true
