@@ -1,7 +1,7 @@
 {
   "site": "プロ野球観戦メモ",
   "baseUrl": "https://pro-baseball-watch-guide.com",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "articles": [
     {
       "type": "article",
@@ -4188,6 +4188,60 @@
         "田和廉の登板場面",
         "小濱佑斗の起用",
         "織田翔希の一軍デビュー"
+      ],
+      "search": true,
+      "sitemap": true
+    },
+    {
+      "type": "watch-note",
+      "path": "/watch-notes/giants-draft-2026-rookies",
+      "source": "watch-notes/giants-draft-2026-rookies.html",
+      "contentSource": "content/watch-notes/giants-draft-2026-rookies.json",
+      "slug": "giants-draft-2026-rookies",
+      "title": "【2026年巨人ドラフト】織田翔希ら指名選手11人を紹介｜背番号・特徴と2027年への期待",
+      "listTitle": "【2026年巨人ドラフト】織田翔希ら指名選手11人を紹介｜背番号・特徴と2027年への期待",
+      "description": "2026年の巨人ドラフトで指名された支配下6人・育成5人の背番号、出身、投打を一覧で紹介。背番号55の織田翔希、横浜高でともに戦った池田聖摩、中学生捕手の関蓮太郎ら11人の持ち味と2027年に期待する役割をまとめました。",
+      "listDescription": "背番号55の織田翔希、横浜高のチームメートだった池田聖摩、育成5位の関蓮太郎ら、巨人が指名した11人の特徴と2027年への期待を紹介します。",
+      "category": "観戦メモ",
+      "group": "watch-notes",
+      "published": "2026-12-22",
+      "updated": "2026-12-22",
+      "keywords": [
+        "巨人 ドラフト 2026",
+        "巨人 新入団選手 2027",
+        "巨人 新人 背番号",
+        "育成ドラフト",
+        "織田翔希",
+        "平田玲翔",
+        "池田聖摩",
+        "杉本真滉",
+        "伊藤櫂人",
+        "松平快聖",
+        "谷渕瑛仁",
+        "柳井球汰",
+        "嶋武仁",
+        "松田陸斗",
+        "関蓮太郎"
+      ],
+      "tags": [
+        "giants",
+        "player-usage"
+      ],
+      "badges": [
+        "巨人",
+        "2026年ドラフト",
+        "新人11人"
+      ],
+      "articleType": "選手について感じたこと",
+      "nextPoints": [
+        "織田翔希がストレートとスライダーでプロの打者をどう攻めるか",
+        "伊藤櫂人が長打力を生かして一軍で打席をつかめるか",
+        "松平快聖のアンダースローを先発と中継ぎのどちらで生かすか"
+      ],
+      "nextPointLabels": [
+        "背番号55の初登板",
+        "右の長距離打者",
+        "松平快聖の起用"
       ],
       "search": true,
       "sitemap": true
