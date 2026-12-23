@@ -1,7 +1,7 @@
 {
   "site": "プロ野球観戦メモ",
   "baseUrl": "https://pro-baseball-watch-guide.com",
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "articles": [
     {
       "type": "article",
@@ -4242,6 +4242,60 @@
         "背番号55の初登板",
         "右の長距離打者",
         "松平快聖の起用"
+      ],
+      "search": true,
+      "sitemap": true
+    },
+    {
+      "type": "watch-note",
+      "path": "/watch-notes/giants-preseason-2027-schedule",
+      "source": "watch-notes/giants-preseason-2027-schedule.html",
+      "contentSource": "content/watch-notes/giants-preseason-2027-schedule.json",
+      "slug": "giants-preseason-2027-schedule",
+      "title": "2027年巨人の練習試合・オープン戦日程｜松井監督の初戦と観戦の見どころ",
+      "listTitle": "2027年巨人の練習試合・オープン戦日程｜松井監督の初戦と観戦の見どころ",
+      "description": "2027年の巨人の一軍・二軍練習試合とオープン戦全16試合を日程・球場・開始時刻別に紹介。松井秀喜監督の初対外試合となる2月16日のDeNA戦、無料観覧の対象、東京ドーム初戦や開幕に向けたポジション争いをまとめます。",
+      "listDescription": "松井監督の初対外試合は2月16日のDeNA戦。巨人の一軍・二軍の練習試合とオープン戦全16試合の日程、球場、開始時刻、選手起用の見どころをまとめます。",
+      "category": "観戦メモ",
+      "group": "watch-notes",
+      "published": "2026-12-24",
+      "updated": "2026-12-24",
+      "keywords": [
+        "巨人 練習試合 2027",
+        "巨人 オープン戦 2027 日程",
+        "松井秀喜監督 初戦",
+        "巨人 二軍 練習試合",
+        "巨人 春季キャンプ 那覇",
+        "宮崎",
+        "東京ドーム",
+        "石塚裕惺",
+        "浦田俊輔",
+        "小森航大郎",
+        "リチャード",
+        "織田翔希",
+        "井上温大",
+        "竹丸和幸"
+      ],
+      "tags": [
+        "giants",
+        "player-usage",
+        "season-preview"
+      ],
+      "badges": [
+        "巨人",
+        "2027年日程",
+        "練習試合・オープン戦"
+      ],
+      "articleType": "チーム・起用・戦い方について感じたこと",
+      "nextPoints": [
+        "2月16日のDeNA戦から3月21日のロッテ戦までに、打順と守備位置がどう変わるか",
+        "石塚裕惺が三塁と遊撃でどれだけ出場機会をつかむか",
+        "井上温大や竹丸和幸が登板ごとに投球回を伸ばす中で、制球や球威にどんな変化があるか"
+      ],
+      "nextPointLabels": [
+        "松井監督のスタメン",
+        "石塚裕惺の起用",
+        "先発陣の調整"
       ],
       "search": true,
       "sitemap": true
