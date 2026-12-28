@@ -1,7 +1,7 @@
 {
   "site": "プロ野球観戦メモ",
   "baseUrl": "https://pro-baseball-watch-guide.com",
-  "updated": "2026-12-26",
+  "updated": "2026-12-29",
   "articles": [
     {
       "type": "article",
@@ -4296,6 +4296,61 @@
         "松井監督のスタメン",
         "石塚裕惺の起用",
         "先発陣の調整"
+      ],
+      "search": true,
+      "sitemap": true
+    },
+    {
+      "type": "watch-note",
+      "path": "/watch-notes/giants-rookie-training-2027",
+      "source": "watch-notes/giants-rookie-training-2027.html",
+      "contentSource": "content/watch-notes/giants-rookie-training-2027.json",
+      "slug": "giants-rookie-training-2027",
+      "title": "2027年巨人の新人合同自主トレ｜日程・Gタウンの見学方法と注目ポイント",
+      "listTitle": "2027年巨人の新人合同自主トレ｜日程・Gタウンの見学方法と注目ポイント",
+      "description": "2027年の巨人の新人合同自主トレは1月12日～24日、休養日は15日と20日。Gタウンでの練習開始時間や一般開放、土日の見学、アクセスのほか、織田翔希らの注目ポイントと関蓮太郎の合流時期を紹介します。",
+      "listDescription": "巨人の新人合同自主トレは1月12日からGタウンで開催。休養日や土日の見学方法、織田翔希らの見どころと関蓮太郎の合流時期をまとめました。",
+      "category": "観戦メモ",
+      "group": "watch-notes",
+      "published": "2026-12-29",
+      "updated": "2026-12-29",
+      "keywords": [
+        "巨人 新人合同自主トレ 2027",
+        "ジャイアンツタウンスタジアム",
+        "Gタウン 見学",
+        "日程",
+        "休養日",
+        "一般開放",
+        "育成選手練習",
+        "織田翔希",
+        "池田聖摩",
+        "平田玲翔",
+        "杉本真滉",
+        "伊藤櫂人",
+        "松平快聖",
+        "谷渕瑛仁",
+        "関蓮太郎"
+      ],
+      "tags": [
+        "giants",
+        "player-usage",
+        "season-preview"
+      ],
+      "badges": [
+        "巨人",
+        "新人合同自主トレ",
+        "Gタウン"
+      ],
+      "articleType": "チーム・起用・戦い方について感じたこと",
+      "nextPoints": [
+        "織田翔希、平田玲翔、杉本真滉が春季キャンプに向けてどう体をつくっていくか",
+        "遊撃手として勝負する池田聖摩の守備と送球",
+        "伊藤櫂人と松平快聖がいつ実戦の機会をつかむか"
+      ],
+      "nextPointLabels": [
+        "高校生投手3人の調整",
+        "池田聖摩の強肩",
+        "大学生2人の実戦デビュー"
       ],
       "search": true,
       "sitemap": true
