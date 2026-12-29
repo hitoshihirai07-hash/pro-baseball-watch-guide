@@ -4302,6 +4302,61 @@
     },
     {
       "type": "watch-note",
+      "path": "/watch-notes/giants-2027-tomoyuki-sugano-return",
+      "source": "watch-notes/giants-2027-tomoyuki-sugano-return.html",
+      "contentSource": "content/watch-notes/giants-2027-tomoyuki-sugano-return.json",
+      "slug": "giants-2027-tomoyuki-sugano-return",
+      "title": "菅野智之の巨人復帰がもたらすもの｜エースの歩みと松井巨人の2027年",
+      "listTitle": "菅野智之の巨人復帰がもたらすもの｜エースの歩みと松井巨人の2027年",
+      "description": "背番号18で巨人に復帰する菅野智之。巨人での12年とメジャーでの2年を振り返り、2013年の日本シリーズで戦った田中将大・則本昂大との共闘や、織田翔希ら次世代の投手への影響を考えます。",
+      "listDescription": "2013年に日本一を争った菅野智之、田中将大、則本昂大が巨人で共闘へ。スガコバの再結成への期待や、織田翔希ら若手にとって菅野の復帰が持つ意味を考えます。",
+      "category": "観戦メモ",
+      "group": "watch-notes",
+      "published": "2026-12-29",
+      "updated": "2026-12-29",
+      "keywords": [
+        "菅野智之",
+        "巨人復帰",
+        "背番号18",
+        "松井秀喜",
+        "2027年",
+        "日本シリーズ",
+        "田中将大",
+        "則本昂大",
+        "戸郷翔征",
+        "小林誠司",
+        "スガコバ",
+        "織田翔希",
+        "竹丸和幸",
+        "井上温大",
+        "選手フォーカス"
+      ],
+      "tags": [
+        "giants",
+        "player-usage",
+        "season-preview"
+      ],
+      "badges": [
+        "巨人",
+        "菅野智之",
+        "巨人復帰"
+      ],
+      "articleType": "選手について感じたこと",
+      "nextPoints": [
+        "メジャーで使用割合が増えたスプリットとシンカーをどう使うか",
+        "小林誠司や岸田行倫とどんな配球を見せるか",
+        "菅野が年間を通してどれだけの試合と投球回を担うか"
+      ],
+      "nextPointLabels": [
+        "菅野の投球",
+        "捕手との組み合わせ",
+        "先発ローテーション"
+      ],
+      "search": true,
+      "sitemap": true
+    },
+    {
+      "type": "watch-note",
       "path": "/watch-notes/giants-rookie-training-2027",
       "source": "watch-notes/giants-rookie-training-2027.html",
       "contentSource": "content/watch-notes/giants-rookie-training-2027.json",
