@@ -1,7 +1,7 @@
 {
   "site": "プロ野球観戦メモ",
   "baseUrl": "https://pro-baseball-watch-guide.com",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "articles": [
     {
       "type": "article",
@@ -4406,6 +4406,52 @@
         "高校生投手3人の調整",
         "池田聖摩の強肩",
         "大学生2人の実戦デビュー"
+      ],
+      "search": true,
+      "sitemap": true
+    },
+    {
+      "type": "watch-note",
+      "path": "/watch-notes/2026-watch-notes-half-year-review",
+      "source": "watch-notes/2026-watch-notes-half-year-review.html",
+      "contentSource": "content/watch-notes/2026-watch-notes-half-year-review.json",
+      "slug": "2026-watch-notes-half-year-review",
+      "title": "【2026年の振り返り】プロ野球観戦メモを始めて半年｜野球をもっと楽しむために",
+      "listTitle": "【2026年の振り返り】プロ野球観戦メモを始めて半年｜野球をもっと楽しむために",
+      "description": "プロ野球観戦メモを始めて約半年。巨人戦を見ながら記事を書いて変わったこと、Player Lensとベンチからの一手を作った理由、2027年のテーマ「定着」について振り返ります。",
+      "listDescription": "堀田賢慎投手の無失点、松井秀喜監督の就任、そして自分で野球ゲームを作った理由。観戦メモを始めてからの半年を振り返ります。",
+      "category": "観戦メモ",
+      "group": "watch-notes",
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "keywords": [
+        "プロ野球観戦メモ",
+        "2026年の振り返り",
+        "巨人",
+        "堀田賢慎",
+        "松井秀喜",
+        "Player Lens",
+        "ベンチからの一手",
+        "2027年",
+        "定着"
+      ],
+      "tags": [
+        "season-review"
+      ],
+      "badges": [
+        "2026年の振り返り",
+        "サイト運営"
+      ],
+      "articleType": "期間・シーズンの総括",
+      "nextPoints": [
+        "松井秀喜監督がどんな野球を見せてくれるか",
+        "巨人のどの選手が活躍するか",
+        "気になった相手選手の成績と実際のプレーを見比べたい"
+      ],
+      "nextPointLabels": [
+        "松井巨人の一年目",
+        "注目の選手",
+        "対戦相手とPlayer Lens"
       ],
       "search": true,
       "sitemap": true
