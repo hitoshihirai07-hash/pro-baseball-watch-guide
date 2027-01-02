@@ -4457,6 +4457,59 @@
       "sitemap": true
     },
     {
+      "type": "watch-note",
+      "path": "/watch-notes/giants-cleanup-hitters-matsui-2027",
+      "source": "watch-notes/giants-cleanup-hitters-matsui-2027.html",
+      "contentSource": "content/watch-notes/giants-cleanup-hitters-matsui-2027.json",
+      "slug": "giants-cleanup-hitters-matsui-2027",
+      "title": "松井秀喜監督が語った巨人の4番とは｜歴代の4番と2027年の打線を考える",
+      "listTitle": "松井秀喜監督が語った巨人の4番とは｜歴代の4番と2027年の打線を考える",
+      "description": "松井秀喜監督の新春インタビューをもとに、歴代97人が務めた巨人の4番を振り返ります。2026年に119試合で4番を務めたダルベック、大城卓三、リチャードらの成績から、DH制が始まる2027年の打線を考えます。",
+      "listDescription": "長嶋茂雄に育てられた松井秀喜が、今度は巨人の4番を選ぶ立場に。歴代の主砲と2026年の起用を振り返り、ダルベック、大城卓三、リチャードらを軸に2027年の打線を考えます。",
+      "category": "観戦メモ",
+      "group": "watch-notes",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "keywords": [
+        "巨人の4番",
+        "巨人 歴代4番",
+        "松井秀喜監督",
+        "2027年 巨人 打線",
+        "長嶋茂雄",
+        "岡本和真",
+        "ダルベック",
+        "大城卓三",
+        "リチャード",
+        "キャベッジ",
+        "石塚裕惺",
+        "指名打者制",
+        "クリーンアップ"
+      ],
+      "tags": [
+        "giants",
+        "player-usage",
+        "season-preview"
+      ],
+      "badges": [
+        "巨人",
+        "歴代4番",
+        "2027年の打線"
+      ],
+      "articleType": "チーム・起用・戦い方について感じたこと",
+      "nextPoints": [
+        "松井監督が練習試合やオープン戦で誰を4番に起用するか",
+        "4番の前後を任される打者と、走者をかえす打席での対応",
+        "一塁、三塁、捕手とDHをどう組み合わせるか"
+      ],
+      "nextPointLabels": [
+        "4番の起用",
+        "3番と5番",
+        "DHの使い方"
+      ],
+      "search": true,
+      "sitemap": true
+    },
+    {
       "type": "recommendation",
       "path": "/articles/baseball-watching-useful-goods",
       "source": "articles/baseball-watching-useful-goods.html",
